@@ -26,7 +26,7 @@ export default function Approach() {
         <div className="mt-16 grid md:grid-cols-2 gap-px bg-black/10 border border-black/10 rounded-[3px] overflow-hidden">
           {PRINCIPLES.map((p) => (
             <div key={p.n} className="bg-[#f4f3ee] p-8 md:p-10 lift">
-              <div className="font-mono text-[11px] tracking-[0.16em] text-[#1d3eff]">{p.n}</div>
+              <div className="font-mono text-[11px] tracking-[0.16em] text-[#556b2f]">{p.n}</div>
               <h3 className="mt-5 font-display font-semibold text-xl md:text-2xl tracking-tight">{p.t}</h3>
               <p className="mt-3 text-[15px] text-[#0a0a0a]/70 leading-relaxed">{p.d}</p>
             </div>
@@ -42,7 +42,7 @@ export default function Approach() {
         </div>
 
         <div className="mt-16">
-          <Link to="/contact" className="inline-flex items-center gap-2 bg-[#1d3eff] hover:bg-[#1733e0] text-white text-sm font-medium px-5 h-11 rounded-[3px]">
+          <Link to="/contact" className="inline-flex items-center gap-2 bg-[#556b2f] hover:bg-[#455a26] text-white text-sm font-medium px-5 h-11 rounded-[3px]">
             Talk to an Engineer <ArrowUpRight size={15} strokeWidth={2.2} />
           </Link>
         </div>

@@ -21,19 +21,19 @@ body {
     --card-foreground: 0 0% 4%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 4%;
-    --primary: 230 100% 56%;
+    --primary: 78 39% 30%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 232 70% 17%;
+    --secondary: 85 30% 17%;
     --secondary-foreground: 0 0% 100%;
     --muted: 40 10% 90%;
     --muted-foreground: 0 0% 32%;
-    --accent: 230 100% 56%;
+    --accent: 78 39% 30%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 70% 50%;
     --destructive-foreground: 0 0% 100%;
     --border: 40 10% 85%;
     --input: 40 10% 85%;
-    --ring: 230 100% 56%;
+    --ring: 78 39% 30%;
     --radius: 0.25rem;
   }
 }

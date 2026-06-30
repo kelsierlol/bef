@@ -47,13 +47,13 @@
 html { scroll-behavior: smooth; }
 
 /* Selection */
-::selection { background: #1d3eff; color: #fff; }
+::selection { background: #556b2f; color: #fff; }
 
 /* Pretty CTA cards */
-.cta-card-blue { background: #1d3eff; color: #fff; }
-.cta-card-navy { background: #0e1849; color: #fff; }
-.cta-card-blue:hover { background: #1733e0; }
-.cta-card-navy:hover { background: #0a1238; }
+.cta-card-blue { background: #556b2f; color: #fff; }
+.cta-card-navy { background: #2d3a1f; color: #fff; }
+.cta-card-blue:hover { background: #455a26; }
+.cta-card-navy:hover { background: #1f2a13; }
 
 /* Step image overlay */
 .step-overlay { background: linear-gradient(180deg, rgba(14,24,73,0.55) 0%, rgba(14,24,73,0.85) 100%); }

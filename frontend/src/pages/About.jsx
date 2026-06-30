@@ -49,7 +49,7 @@ export default function About() {
       </div>
 
       <div className="mt-20">
-        <Link to="/contact" className="inline-flex items-center gap-2 bg-[#1d3eff] hover:bg-[#1733e0] text-white text-sm font-medium px-5 h-11 rounded-[3px]">
+        <Link to="/contact" className="inline-flex items-center gap-2 bg-[#556b2f] hover:bg-[#455a26] text-white text-sm font-medium px-5 h-11 rounded-[3px]">
           Talk to the Founder <ArrowUpRight size={15} strokeWidth={2.2} />
         </Link>
       </div>
