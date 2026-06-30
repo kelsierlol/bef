@@ -18,19 +18,19 @@ export default function Navbar() {
   useEffect(() => { setOpen(false); }, [location.pathname]);
 
   return (
-    <header className={`fixed top-0 inset-x-0 z-50 transition-colors duration-300 ${scrolled ? 'bg-[#ffffff]/85 backdrop-blur-md border-b border-black/5' : 'bg-transparent'}`}>
+    <header className={`fixed top-0 inset-x-0 z-50 transition-colors duration-300 ${scrolled ? 'bg-white/85 backdrop-blur-md border-b border-black/5' : 'bg-transparent'}`}>
       <nav className="max-w-[1400px] mx-auto h-16 px-5 md:px-10 flex items-center justify-between">
         <Link to="/" className="flex items-center gap-2 group">
           <span className="w-7 h-7 grid place-items-center bg-[#3d4f1f] text-white font-display font-bold rounded-[3px] text-sm group-hover:scale-[1.04] transition-transform">B</span>
-          <span className="font-display font-semibold tracking-tight text-[15px]">{COMPANY.name}</span>
+          <span className={`font-display font-semibold tracking-tight text-[15px] ${scrolled ? 'text-[#0a0a0a]' : 'text-white'}`}>{COMPANY.name}</span>
         </Link>
 
         <div className="hidden md:flex items-center gap-9 absolute left-1/2 -translate-x-1/2">
           {NAV_LINKS.map((l) => (
             l.href.startsWith('/#') ? (
-              <a key={l.href} href={l.href} className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#0a0a0a]/80 hover:text-[#0a0a0a] underline-link">{l.label}</a>
+              <a key={l.href} href={l.href} className={`font-mono text-[11px] uppercase tracking-[0.14em] underline-link ${scrolled ? 'text-[#0a0a0a]/80 hover:text-[#0a0a0a]' : 'text-white/85 hover:text-white'}`}>{l.label}</a>
             ) : (
-              <Link key={l.href} to={l.href} className="font-mono text-[11px] uppercase tracking-[0.14em] text-[#0a0a0a]/80 hover:text-[#0a0a0a] underline-link">{l.label}</Link>
+              <Link key={l.href} to={l.href} className={`font-mono text-[11px] uppercase tracking-[0.14em] underline-link ${scrolled ? 'text-[#0a0a0a]/80 hover:text-[#0a0a0a]' : 'text-white/85 hover:text-white'}`}>{l.label}</Link>
             )
           ))}
         </div>

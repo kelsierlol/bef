@@ -8,29 +8,29 @@ export default function Home() {
   return (
     <div className="pt-16">
       {/* HERO */}
-      <section className="relative overflow-hidden">
-        <div className="max-w-[1400px] mx-auto px-5 md:px-10 pt-24 md:pt-36 pb-40 md:pb-56 relative">
+      <section className="hero-bg relative overflow-hidden text-white">
+        <div className="max-w-[1400px] mx-auto px-5 md:px-10 pt-32 md:pt-44 pb-40 md:pb-56 relative">
           <div className="grid md:grid-cols-12 gap-10 relative z-10">
             <div className="md:col-span-7 fade-up">
-              <h1 className="font-display font-semibold text-[44px] sm:text-6xl md:text-[80px] leading-[0.98] tracking-[-0.035em]">
+              <h1 className="font-display font-semibold text-[44px] sm:text-6xl md:text-[80px] leading-[0.98] tracking-[-0.035em] text-white">
                 Precision Industrial Components for the Conditions That Destroy Ordinary Ones.
               </h1>
             </div>
             <div className="md:col-span-5 md:pt-3 fade-up" style={{ animationDelay: '120ms' }}>
-              <p className="text-[15px] md:text-[16px] leading-[1.6] text-[#0a0a0a]/75 max-w-md">
+              <p className="text-[15px] md:text-[16px] leading-[1.6] text-white/75 max-w-md">
                 {COMPANY.subtagline}
               </p>
             </div>
           </div>
 
-          <div className="particle-wave absolute inset-x-0 bottom-0 h-[260px] pointer-events-none" aria-hidden />
+          <div className="particle-wave absolute inset-x-0 bottom-0 h-[280px] pointer-events-none" aria-hidden />
 
           <div className="relative z-10 mt-16 md:mt-24 grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-md md:max-w-lg md:ml-auto fade-up" style={{ animationDelay: '220ms' }}>
             <Link to="/contact" className="cta-card-blue rounded-[3px] px-5 py-5 flex items-center justify-between transition-colors">
               <span className="font-medium">Request a Quote</span>
               <ArrowUpRight size={18} strokeWidth={2} />
             </Link>
-            <Link to="/what-we-deal" className="cta-card-navy rounded-[3px] px-5 py-5 flex items-center justify-between transition-colors">
+            <Link to="/what-we-deal" className="rounded-[3px] px-5 py-5 flex items-center justify-between transition-colors bg-white/10 hover:bg-white/15 border border-white/20 text-white backdrop-blur-sm">
               <span className="font-medium">What We Deal</span>
               <ArrowUpRight size={18} strokeWidth={2} />
             </Link>
