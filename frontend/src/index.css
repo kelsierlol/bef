@@ -4,7 +4,7 @@
 @tailwind components;
 @tailwind utilities;
 
-html, body { background: #f4f3ee; }
+html, body { background: #ffffff; }
 body {
   margin: 0;
   font-family: 'Inter', system-ui, sans-serif;
@@ -15,25 +15,25 @@ body {
 
 @layer base {
   :root {
-    --background: 48 17% 95%;
+    --background: 0 0% 100%;
     --foreground: 0 0% 4%;
     --card: 0 0% 100%;
     --card-foreground: 0 0% 4%;
     --popover: 0 0% 100%;
     --popover-foreground: 0 0% 4%;
-    --primary: 78 39% 30%;
+    --primary: 78 44% 21%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 85 30% 17%;
+    --secondary: 85 38% 10%;
     --secondary-foreground: 0 0% 100%;
-    --muted: 40 10% 90%;
+    --muted: 0 0% 96%;
     --muted-foreground: 0 0% 32%;
-    --accent: 78 39% 30%;
+    --accent: 78 44% 21%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 70% 50%;
     --destructive-foreground: 0 0% 100%;
-    --border: 40 10% 85%;
-    --input: 40 10% 85%;
-    --ring: 78 39% 30%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 78 44% 21%;
     --radius: 0.25rem;
   }
 }

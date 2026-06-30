@@ -24,11 +24,11 @@ export default function WhatWeDeal() {
                 <img src={c.image} alt={c.title} className="w-full h-full object-cover group-hover:scale-[1.04] transition-transform duration-500" />
               </div>
               <div className="md:col-span-7 p-8 md:p-12 flex flex-col justify-center">
-                <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#556b2f]">.0{i + 1}</div>
+                <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#3d4f1f]">.0{i + 1}</div>
                 <h2 className="mt-3 font-display font-semibold text-3xl md:text-4xl tracking-[-0.025em] leading-[1.05]">{c.title}</h2>
                 <p className="mt-4 text-[15px] text-[#0a0a0a]/70 leading-relaxed max-w-2xl">{c.short}</p>
                 <div className="mt-5 text-sm text-[#0a0a0a]/55"><span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#0a0a0a]/45 mr-2">Brand</span>{c.brand}</div>
-                <div className="mt-7 inline-flex items-center gap-2 text-sm font-medium text-[#556b2f]">
+                <div className="mt-7 inline-flex items-center gap-2 text-sm font-medium text-[#3d4f1f]">
                   See category details <ArrowUpRight size={15} strokeWidth={2.2} />
                 </div>
               </div>

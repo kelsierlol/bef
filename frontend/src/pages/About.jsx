@@ -41,7 +41,7 @@ export default function About() {
           { t: 'Reliability over lowest price', d: 'Every brand on the shelf is there for a reason.' },
           { t: "An engineer's judgement", d: 'Behind every recommendation, not a price list.' },
         ].map((b) => (
-          <div key={b.t} className="bg-[#f4f3ee] p-7">
+          <div key={b.t} className="bg-[#ffffff] p-7">
             <h3 className="font-display font-semibold text-lg tracking-tight">{b.t}</h3>
             <p className="mt-3 text-sm text-[#0a0a0a]/65 leading-relaxed">{b.d}</p>
           </div>
@@ -49,7 +49,7 @@ export default function About() {
       </div>
 
       <div className="mt-20">
-        <Link to="/contact" className="inline-flex items-center gap-2 bg-[#556b2f] hover:bg-[#455a26] text-white text-sm font-medium px-5 h-11 rounded-[3px]">
+        <Link to="/contact" className="inline-flex items-center gap-2 bg-[#3d4f1f] hover:bg-[#2f3f15] text-white text-sm font-medium px-5 h-11 rounded-[3px]">
           Talk to the Founder <ArrowUpRight size={15} strokeWidth={2.2} />
         </Link>
       </div>

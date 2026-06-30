@@ -20,7 +20,7 @@ export default function CategoryPage() {
 
         <div className="mt-8 grid md:grid-cols-12 gap-10">
           <div className="md:col-span-7">
-            <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#556b2f]">Category</div>
+            <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#3d4f1f]">Category</div>
             <h1 className="mt-3 font-display font-semibold text-4xl sm:text-6xl md:text-[72px] leading-[0.98] tracking-[-0.035em]">{cat.title}</h1>
             <p className="mt-7 text-[16px] text-[#0a0a0a]/70 leading-relaxed max-w-xl">{cat.short}</p>
           </div>
@@ -51,13 +51,13 @@ export default function CategoryPage() {
               <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#0a0a0a]/55">Industries</div>
               <ul className="mt-4 flex flex-wrap gap-2">
                 {cat.industries.map((ind) => (
-                  <li key={ind} className="text-xs px-2.5 py-1 rounded-[2px] bg-[#2d3a1f] text-white font-mono uppercase tracking-[0.12em]">{ind}</li>
+                  <li key={ind} className="text-xs px-2.5 py-1 rounded-[2px] bg-[#1a2410] text-white font-mono uppercase tracking-[0.12em]">{ind}</li>
                 ))}
               </ul>
-              <Link to="/contact" className="mt-7 inline-flex items-center justify-between gap-2 w-full bg-[#556b2f] hover:bg-[#455a26] text-white text-sm font-medium px-4 h-11 rounded-[3px]">
+              <Link to="/contact" className="mt-7 inline-flex items-center justify-between gap-2 w-full bg-[#3d4f1f] hover:bg-[#2f3f15] text-white text-sm font-medium px-4 h-11 rounded-[3px]">
                 Request a Quote <ArrowUpRight size={15} />
               </Link>
-              <Link to="/contact" className="mt-2 inline-flex items-center justify-between gap-2 w-full bg-[#2d3a1f] text-white text-sm font-medium px-4 h-11 rounded-[3px] hover:bg-[#1f2a13]">
+              <Link to="/contact" className="mt-2 inline-flex items-center justify-between gap-2 w-full bg-[#1a2410] text-white text-sm font-medium px-4 h-11 rounded-[3px] hover:bg-[#0f1608]">
                 Talk to an Engineer <ArrowUpRight size={15} />
               </Link>
             </div>

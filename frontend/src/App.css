@@ -1,4 +1,4 @@
-.App { min-height: 100vh; background: #f4f3ee; color: #0a0a0a; }
+.App { min-height: 100vh; background: #ffffff; color: #0a0a0a; }
 
 /* Typography */
 .font-display { font-family: 'Inter Tight', 'Inter', system-ui, sans-serif; letter-spacing: -0.025em; }
@@ -47,13 +47,13 @@
 html { scroll-behavior: smooth; }
 
 /* Selection */
-::selection { background: #556b2f; color: #fff; }
+::selection { background: #3d4f1f; color: #fff; }
 
 /* Pretty CTA cards */
-.cta-card-blue { background: #556b2f; color: #fff; }
-.cta-card-navy { background: #2d3a1f; color: #fff; }
-.cta-card-blue:hover { background: #455a26; }
-.cta-card-navy:hover { background: #1f2a13; }
+.cta-card-blue { background: #3d4f1f; color: #fff; }
+.cta-card-navy { background: #1a2410; color: #fff; }
+.cta-card-blue:hover { background: #2f3f15; }
+.cta-card-navy:hover { background: #0f1608; }
 
 /* Step image overlay */
-.step-overlay { background: linear-gradient(180deg, rgba(14,24,73,0.55) 0%, rgba(14,24,73,0.85) 100%); }
+.step-overlay { background: linear-gradient(180deg, rgba(26,36,16,0.55) 0%, rgba(26,36,16,0.88) 100%); }

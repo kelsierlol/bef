@@ -43,12 +43,12 @@ export default function Contact() {
           <div className="md:col-span-7">
             {submitted ? (
               <div className="rounded-[6px] border border-black/10 bg-white p-10 text-center">
-                <div className="mx-auto w-12 h-12 grid place-items-center rounded-full bg-[#556b2f]/10 text-[#556b2f]">
+                <div className="mx-auto w-12 h-12 grid place-items-center rounded-full bg-[#3d4f1f]/10 text-[#3d4f1f]">
                   <CheckCircle2 size={26} />
                 </div>
                 <h3 className="mt-5 font-display font-semibold text-2xl tracking-tight">Request received.</h3>
                 <p className="mt-3 text-[15px] text-[#0a0a0a]/65 max-w-md mx-auto">An engineer will get back within one working day. For urgent requirements, email us directly at <span className="font-medium text-[#0a0a0a]">{COMPANY.email}</span>.</p>
-                <button onClick={() => { setSubmitted(false); setForm({ name: '', company: '', location: '', interest: '', message: '' }); }} className="mt-7 inline-flex items-center gap-2 text-sm font-medium text-[#556b2f]">
+                <button onClick={() => { setSubmitted(false); setForm({ name: '', company: '', location: '', interest: '', message: '' }); }} className="mt-7 inline-flex items-center gap-2 text-sm font-medium text-[#3d4f1f]">
                   Send another <ArrowUpRight size={14} />
                 </button>
               </div>
@@ -84,7 +84,7 @@ export default function Contact() {
                   <Label className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#0a0a0a]/60">Message *</Label>
                   <Textarea value={form.message} onChange={(e) => update('message', e.target.value)} rows={6} placeholder="Tell us about the application, environment, and quantity." className="mt-2 rounded-[3px]" />
                 </div>
-                <button type="submit" className="inline-flex items-center gap-2 bg-[#556b2f] hover:bg-[#455a26] text-white text-sm font-medium px-5 h-11 rounded-[3px] transition-colors">
+                <button type="submit" className="inline-flex items-center gap-2 bg-[#3d4f1f] hover:bg-[#2f3f15] text-white text-sm font-medium px-5 h-11 rounded-[3px] transition-colors">
                   Send Request <ArrowUpRight size={15} strokeWidth={2.2} />
                 </button>
               </form>
@@ -100,7 +100,7 @@ export default function Contact() {
                 <li className="flex justify-between gap-4"><span className="text-[#0a0a0a]/60">HQ</span><span className="font-medium">{COMPANY.city}</span></li>
               </ul>
             </div>
-            <div className="rounded-[6px] bg-[#2d3a1f] text-white p-7">
+            <div className="rounded-[6px] bg-[#1a2410] text-white p-7">
               <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-white/50">What to expect</div>
               <ol className="mt-5 space-y-3 text-sm text-white/85 list-decimal list-inside marker:text-white/40">
                 <li>Engineer review of your application and environment.</li>

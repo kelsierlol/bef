@@ -39,7 +39,7 @@ export default function Home() {
       </section>
 
       {/* PEDIGREE STRIP */}
-      <section className="border-y border-black/10 bg-[#efeee9]">
+      <section className="border-y border-black/10 bg-[#f5f5f4]">
         <div className="max-w-[1400px] mx-auto px-5 md:px-10 py-7 flex flex-col md:flex-row items-center gap-6 md:gap-12 overflow-hidden">
           <div className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#0a0a0a]/60 whitespace-nowrap">Built by engineers from</div>
           <div className="flex-1 overflow-hidden">
@@ -74,7 +74,7 @@ export default function Home() {
               <span className="inline-block self-start font-mono text-[10px] uppercase tracking-[0.2em] border border-white/40 px-2.5 py-1 rounded-[2px] mb-6 backdrop-blur-sm bg-white/5">{s.tag}</span>
               <h3 className="font-display font-semibold text-3xl md:text-5xl tracking-[-0.02em] max-w-2xl leading-[1.05]">{s.title}</h3>
               <p className="mt-5 max-w-xl text-white/85 leading-relaxed text-[15px]">{s.body}</p>
-              <Link to={s.href} className="mt-7 inline-flex items-center gap-2 bg-white text-[#2d3a1f] text-sm font-medium px-4 h-10 rounded-[3px] self-start hover:bg-white/90">
+              <Link to={s.href} className="mt-7 inline-flex items-center gap-2 bg-white text-[#1a2410] text-sm font-medium px-4 h-10 rounded-[3px] self-start hover:bg-white/90">
                 {s.cta} <ArrowUpRight size={15} strokeWidth={2.2} />
               </Link>
             </div>
@@ -92,22 +92,22 @@ export default function Home() {
         </p>
         <div className="mt-14 grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-black/10 border border-black/10 rounded-[3px] overflow-hidden">
           {WHY_POINTS.map((w) => (
-            <div key={w.n} className="bg-[#f4f3ee] p-7 lift">
-              <div className="font-mono text-[11px] tracking-[0.16em] text-[#556b2f]">{w.n}</div>
+            <div key={w.n} className="bg-[#ffffff] p-7 lift">
+              <div className="font-mono text-[11px] tracking-[0.16em] text-[#3d4f1f]">{w.n}</div>
               <h3 className="mt-6 font-display font-semibold text-xl tracking-tight">{w.title}</h3>
               <p className="mt-3 text-sm text-[#0a0a0a]/65 leading-relaxed">{w.body}</p>
             </div>
           ))}
         </div>
         <div className="mt-12">
-          <Link to="/approach" className="inline-flex items-center gap-2 bg-[#556b2f] hover:bg-[#455a26] text-white text-sm font-medium px-5 h-11 rounded-[3px]">
+          <Link to="/approach" className="inline-flex items-center gap-2 bg-[#3d4f1f] hover:bg-[#2f3f15] text-white text-sm font-medium px-5 h-11 rounded-[3px]">
             Our Selection Philosophy <ArrowUpRight size={15} strokeWidth={2.2} />
           </Link>
         </div>
       </section>
 
       {/* CATEGORIES PREVIEW */}
-      <section className="bg-[#2d3a1f] text-white">
+      <section className="bg-[#1a2410] text-white">
         <div className="max-w-[1400px] mx-auto px-5 md:px-10 py-24">
           <div className="text-center max-w-3xl mx-auto">
             <h2 className="font-display font-semibold text-3xl sm:text-5xl md:text-[64px] leading-[1.02] tracking-[-0.03em]">What We Deal</h2>
@@ -143,8 +143,8 @@ export default function Home() {
         </p>
         <div className="mt-14 grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-black/10 border border-black/10 rounded-[3px] overflow-hidden">
           {INDUSTRIES.map((ind, i) => (
-            <div key={ind.name} className="bg-[#f4f3ee] p-7 lift">
-              <div className="font-mono text-[11px] tracking-[0.16em] text-[#556b2f]">.0{i + 1}</div>
+            <div key={ind.name} className="bg-[#ffffff] p-7 lift">
+              <div className="font-mono text-[11px] tracking-[0.16em] text-[#3d4f1f]">.0{i + 1}</div>
               <h3 className="mt-6 font-display font-semibold text-xl tracking-tight">{ind.name}</h3>
               <p className="mt-3 text-sm text-[#0a0a0a]/65 leading-relaxed">{ind.body}</p>
             </div>
@@ -173,7 +173,7 @@ export default function Home() {
           <FAQSection items={FAQS} />
         </div>
         <div className="mt-10">
-          <Link to="/contact" className="inline-flex items-center gap-2 bg-[#556b2f] hover:bg-[#455a26] text-white text-sm font-medium px-5 h-11 rounded-[3px]">
+          <Link to="/contact" className="inline-flex items-center gap-2 bg-[#3d4f1f] hover:bg-[#2f3f15] text-white text-sm font-medium px-5 h-11 rounded-[3px]">
             Talk to an Engineer <ArrowUpRight size={15} strokeWidth={2.2} />
           </Link>
         </div>

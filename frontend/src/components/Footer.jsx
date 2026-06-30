@@ -5,7 +5,7 @@ import { COMPANY, CATEGORIES } from '../data/mock';
 
 export default function Footer() {
   return (
-    <footer className="bg-[#2d3a1f] text-white">
+    <footer className="bg-[#1a2410] text-white">
       <div className="max-w-[1400px] mx-auto px-5 md:px-10 pt-20 pb-10">
         <div className="grid md:grid-cols-12 gap-10">
           <div className="md:col-span-5">
@@ -13,7 +13,7 @@ export default function Footer() {
             <h3 className="font-display text-4xl md:text-5xl font-semibold leading-[1.05] tracking-tight">
               Spec a component<br />for your hardest spot.
             </h3>
-            <Link to="/contact" className="mt-8 inline-flex items-center gap-2 bg-white text-[#2d3a1f] text-sm font-medium px-5 h-11 rounded-[3px] hover:bg-white/90 transition-colors">
+            <Link to="/contact" className="mt-8 inline-flex items-center gap-2 bg-white text-[#1a2410] text-sm font-medium px-5 h-11 rounded-[3px] hover:bg-white/90 transition-colors">
               Request a Quote <ArrowUpRight size={15} strokeWidth={2.2} />
             </Link>
           </div>
@@ -49,7 +49,7 @@ export default function Footer() {
 
         <div className="mt-16 pt-6 border-t border-white/10 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 text-xs text-white/50">
           <div className="flex items-center gap-2">
-            <span className="w-5 h-5 grid place-items-center bg-[#556b2f] text-white font-display font-bold rounded-[2px] text-[10px]">B</span>
+            <span className="w-5 h-5 grid place-items-center bg-[#3d4f1f] text-white font-display font-bold rounded-[2px] text-[10px]">B</span>
             <span>© {new Date().getFullYear()} {COMPANY.name}. All rights reserved.</span>
           </div>
           <div className="font-mono uppercase tracking-[0.16em]">Built for failure-critical environments.</div>
